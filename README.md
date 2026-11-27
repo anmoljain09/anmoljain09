@@ -3,9 +3,12 @@
 
 # 👋 Hi, I'm Anmol Jain!
 
-### Computer Science & Engineering Student | BVCOE, Delhi, India
+### Computer Science & Engineering Student
+**BVCOE, Delhi, India**
 
 </div>
+
+---
 
 <div align="center">
 
@@ -15,33 +18,35 @@ I am passionate about exploring engineering principles, understanding how techno
 
 </div>
 
-## 🎯 What I Focus On
+## What I Focus On
 
 <div align="center">
 
-**Software Development** – Building practical, efficient, and user-friendly applications.
+**Software Development** · Building practical, efficient, and user-friendly applications.
 
-**Programming & Problem Solving** – Strengthening logical thinking and writing clean, maintainable code.
+**Programming & Problem Solving** · Strengthening logical thinking and writing clean, maintainable code.
 
-**Web Development** – Exploring modern technologies and creating meaningful digital experiences.
+**Web Development** · Exploring modern technologies and creating meaningful digital experiences.
 
-**Data Structures & Algorithms** – Developing strong problem-solving and computational thinking skills.
+**Data Structures & Algorithms** · Developing strong problem-solving and computational thinking skills.
 
-**Engineering & Technology** – Understanding real-world systems, architectures, and emerging innovations.
+**Engineering & Technology** · Understanding real-world systems, architectures, and emerging innovations.
 
-**Continuous Learning** – Constantly exploring new tools, technologies, and concepts to broaden my technical perspective.
+**Continuous Learning** · Constantly exploring new tools, technologies, and concepts to broaden my technical perspective.
 
 </div>
 
-## 💡 My Approach
+## My Approach
 
 <div align="center">
 
-I strive to build knowledge that is not just theoretically strong but also practically sound and meticulously executed. I enjoy experimenting with ideas, working on projects, learning from mistakes, and continuously improving my technical abilities.
+I strive to build knowledge that is not just theoretically strong but also practically sound and meticulously executed.
+
+I enjoy experimenting with ideas, working on projects, learning from mistakes, and continuously improving my technical abilities.
 
 </div>
 
-## 🚀 Why GitHub?
+## Why GitHub?
 
 <div align="center">
 
@@ -51,7 +56,7 @@ If GitHub is your favourite place to explore, build, experiment, and learn, we a
 
 </div>
 
-## 🌐 Connect With Me
+## Connect With Me
 
 <div align="center">
 
@@ -63,6 +68,6 @@ If GitHub is your favourite place to explore, build, experiment, and learn, we a
 
 ---
 
-Thanks for visiting my profile! 😊
+*Thanks for visiting my profile!*
 
 </div>
