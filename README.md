@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Anmol Jain!
+# Hi, I'm Anmol Jain!
 
 ### Computer Science & Engineering Student
 **BVCOE, Delhi, India**
